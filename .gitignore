@@ -1,0 +1,21 @@
+# Secrets
+.env
+*.key
+*.cle
+*.pem
+*.p12
+*.pfx
+
+# Journaux et bases
+*.log
+*.evtx
+*.db
+
+# Fichiers temporaires
+~$*
+.~lock*
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.obsidian/
