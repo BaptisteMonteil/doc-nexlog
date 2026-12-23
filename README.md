@@ -18,9 +18,11 @@ Projet tutoré de BUT3 Réseaux et Télécommunications, parcours Cybersécurit�
 | **Pitch public (J2)** | **Prochaine échéance : 7 janvier 2027, 13 h 30** |
 | Serveur et interface web | Prototype en Rust qui fonctionne, version 0.2.0 |
 | Agent | Deux versions incompatibles : Go (0.1) et Rust (0.2). [À trancher](docs/03-organisation/decisions.md#d1--quel-agent-garder-) |
-| Entretiens avec des prestataires et des PME | Aucun compte rendu à ce jour |
+| Affiche (J3), résumé technique (J4), évaluation (J5) | [Premières versions](docs/03-organisation/jalons.md#ce-qui-est-déjà-préparé) à relire |
+| Entretiens avec des prestataires et des PME | Aucun compte rendu à ce jour. [Guide prêt](docs/01-besoin/entretiens/README.md) |
+| Améliorations | [Seize idées à voter](docs/05-ameliorations/README.md), [cinq outils prêts](outils/README.md) |
 
-**À faire en premier :** lire les [décisions à prendre](docs/03-organisation/decisions.md#à-trancher-en-équipe). Trois d'entre elles changent le contenu du pitch.
+**À faire en premier :** lire les [décisions à prendre](docs/03-organisation/decisions.md#à-trancher-en-équipe), dont trois changent le contenu du pitch. Puis faire passer le [test de lecture](outils/test-de-lecture/README.md) à deux ou trois proches chacun pendant les vacances.
 
 ## Trouver une information
 
@@ -32,16 +34,21 @@ Projet tutoré de BUT3 Réseaux et Télécommunications, parcours Cybersécurit�
 | Le sens d'un mot technique | [Glossaire](docs/00-projet/glossaire.md) |
 | À qui on vend, contre qui | [Cibles et marché](docs/01-besoin/cibles-et-marche.md) |
 | RGPD, NIS2, ISO 27001 | [Réglementation](docs/01-besoin/reglementation.md) |
+| Écouter de vrais clients | [Entretiens](docs/01-besoin/entretiens/README.md) |
 | Comment ça marche | [Architecture](docs/02-technique/architecture.md) |
 | Comment une alerte est décidée et rédigée | [Détection et alertes](docs/02-technique/detection-et-alertes.md) |
 | L'essayer ou l'installer | [Prise en main](docs/02-technique/prise-en-main.md) |
 | Les chiffres qu'on peut citer, et leurs limites | [Essais et mesures](docs/02-technique/essais-et-mesures.md) |
+| Comprendre et défendre le code | [Visite du code](docs/02-technique/visite-du-code.md) |
 | Les dates de rendu et les consignes | [Jalons](docs/03-organisation/jalons.md) |
 | Les tâches et leurs responsables | [Planning](docs/03-organisation/planning.md) |
 | Ce qui est décidé, ce qui ne l'est pas | [Décisions](docs/03-organisation/decisions.md) |
+| Ce qui peut mal tourner, et la parade | [Risques](docs/03-organisation/risques.md) |
 | Les réunions | [Comptes rendus](docs/03-organisation/reunions/README.md) |
 | Logo, couleurs, polices | [Charte graphique](docs/04-communication/charte-graphique.md) |
 | Quoi dire au jury, aux prestataires, aux PME | [Discours](docs/04-communication/discours.md) |
+| Les idées pour aller plus loin, et y voter | [Améliorations](docs/05-ameliorations/README.md) |
+| Test, diagnostic, fiche, maquette, règles | [Outils](outils/README.md) |
 
 ## Les autres dépôts
 

@@ -37,12 +37,13 @@ Les priorités viennent du document d'équipe du 15 décembre. La dernière colo
 | Interface | Liste, détail et suivi des alertes | POC | ✅ |
 | Interface | Tableau de bord | Souhaitable | ✅ |
 | Interface | Rapport mensuel d'une page | Évolution | ✅ |
-| Interface | Console du prestataire, plusieurs clients | Souhaitable | ❌ Au minimum une maquette pour le pitch et le rapport |
+| Interface | Console du prestataire, plusieurs clients | Souhaitable | 🟡 [Maquette et découpage](../05-ameliorations/console-prestataire.md) prêts, rien de codé |
 | Sécurité | Connexion et rôles | POC | ✅ Administrateur, prestataire, lecteur |
 | Sécurité | Double authentification | Souhaitable | ✅ |
 | Sécurité | Durée de conservation réglable, purge | Souhaitable | ✅ 30 jours en base, 180 jours en archives |
 | Conformité | Correspondance entre règles et ISO 27001 | Souhaitable | ✅ |
-| Conformité | Assistant de signalement, diagnostic en 10 questions, dossier de preuves | Souhaitable | ❌ |
+| Conformité | Diagnostic en 10 questions | Souhaitable | 🟡 [Page séparée](../../outils/diagnostic/index.html), hors du prototype |
+| Conformité | Assistant de signalement, dossier de preuves | Souhaitable | ❌ |
 | Démo | Attaques rejouables | POC | ✅ 13 attaques |
 | Démo | Mesures sur le matériel cible | POC | ❌ Faites sur machine virtuelle, pas sur mini-PC |
 
@@ -61,4 +62,4 @@ La console du prestataire et le domaine « Conformité » ne figurent pas dans l
 
 ## Changer le périmètre
 
-Ajouter ou retirer une fonction POC demande une ligne dans les [décisions](../03-organisation/decisions.md) : ce qu'on gagne, ce qu'on abandonne, l'effet sur le planning.
+Les idées nouvelles se classent et se votent dans [Améliorations](../05-ameliorations/README.md). Ajouter ou retirer une fonction POC demande une ligne dans les [décisions](../03-organisation/decisions.md) : ce qu'on gagne, ce qu'on abandonne, l'effet sur le planning.

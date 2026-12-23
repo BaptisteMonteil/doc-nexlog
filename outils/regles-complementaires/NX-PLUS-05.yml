@@ -1,0 +1,42 @@
+title: Antivirus affaibli
+id: NX-PLUS-05
+status: experimental
+description: Une commande demande à Microsoft Defender d'ignorer un dossier, un programme, ou de réduire sa protection.
+author: Équipe Nexlog
+date: 2026-12-23
+tags: [attack.defense_evasion, attack.t1562.001]
+logsource: {product: nexlog}
+detection:
+  source:
+    action: [programme_lance, script_suspect]
+  exclusion:
+    commande|re: '(?i)(add|set)-mppreference.*-exclusion(path|process|extension|ipaddress)'
+  reduction:
+    commande|re: '(?i)set-mppreference.*-disable[a-z]+\s+(\$true|1)'
+  registre:
+    commande|re: '(?i)reg(\.exe)?"?\s+add.*windows defender\\exclusions'
+  condition: source and (exclusion or reduction or registre)
+level: high
+falsepositives:
+  - Logiciel professionnel qui demande une exclusion à l'installation
+nexlog:
+  score: 62
+  facteurs: {hors_horaires: 12, logiciel_installe: -12, admin_habituel: -24}
+  regrouper: [machine]
+  silence: 6h
+  iso27001: ["8.7", "8.9", "8.16"]
+  fiche:
+    titre: "L'antivirus ne surveille plus tout {machine}"
+    question: "Votre prestataire a-t-il modifié les réglages de l'antivirus de {machine} ?"
+    passe: "Le {date}, une commande a demandé à l'antivirus de {machine} d'ignorer certains fichiers ou de réduire sa protection[[, avec le compte « {compte} »]]."
+    pourquoi: "Certains logiciels professionnels le demandent. Les virus aussi : ils se rangent là où l'antivirus ne regarde plus."
+    gestes:
+      - "Demandez à votre prestataire s'il a fait ce réglage."
+      - "En attendant sa réponse, n'ouvrez aucune pièce jointe sur {machine}."
+    expert: "Aujourd'hui si personne ne reconnaît ce réglage."
+  technique:
+    resume: "Exclusion ajoutée ou protection réduite dans Defender, sans événement 5001."
+    verifications:
+      - "Commande : {commande}"
+      - "Réglages actuels : Get-MpPreference | Select Exclusion*, Disable*"
+      - "Analyser le dossier exclu, puis retirer l'exclusion."

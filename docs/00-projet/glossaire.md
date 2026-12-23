@@ -11,6 +11,7 @@ maj: 2026-12-23
 | **Agent** | Petit programme installé sur chaque ordinateur surveillé. Il lit les journaux et envoie l'utile au serveur. |
 | **Alerte** | Message produit quand un ou plusieurs événements suspects méritent l'attention de quelqu'un. |
 | **ANSSI** | Agence nationale de la sécurité des systèmes d'information. |
+| **Compte piège** | Compte créé exprès, qui n'appartient à personne. Celui qui l'essaie est presque sûrement un intrus. En anglais, *honeytoken*. |
 | **Corrélation** | Relier plusieurs faits pour comprendre qu'ils font partie de la même histoire. |
 | **EDR** | Outil qui surveille un poste et peut bloquer une attaque. Nexlog n'en est pas un. |
 | **Enrôlement** | Première inscription d'un agent auprès du serveur, avec un jeton à usage unique. |
@@ -20,6 +21,7 @@ maj: 2026-12-23
 | **ISO/IEC 27001** | Norme volontaire sur la gestion de la sécurité de l'information. |
 | **Journal (log)** | Trace écrite automatiquement par un système : connexion, erreur, programme lancé. |
 | **journald** | Service qui gère les journaux sur la plupart des Linux récents. |
+| **Loi « Résilience »** | Loi française qui transpose NIS2, votée le 15 décembre 2026. Ses décrets sont attendus. |
 | **MITRE ATT&CK** | Catalogue public des techniques d'attaque. Chaque règle peut y renvoyer. |
 | **NIS2** | Directive européenne qui impose des mesures de sécurité à de nombreuses organisations. |
 | **Normalisation** | Ramener des journaux de formats différents à une forme commune. |

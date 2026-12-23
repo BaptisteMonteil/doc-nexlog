@@ -1,0 +1,44 @@
+title: Logiciel de prise en main à distance installé
+id: NX-PLUS-02
+status: experimental
+description: Un outil de contrôle à distance (AnyDesk, TeamViewer, RustDesk…) jamais vu dans l'entreprise vient d'être installé.
+author: Équipe Nexlog
+date: 2026-12-23
+tags: [attack.command_and_control, attack.t1219]
+logsource: {product: nexlog}
+detection:
+  nom:
+    action: service_cree
+    service|contains: &outils [anydesk, teamviewer, rustdesk, screenconnect, splashtop, ateraagent, supremo, ultraviewer, logmein, gotoassist, gotoresolve, dwagent, dwservice, meshagent, mesh agent, zoho assist, zohoassist, remotepc, aeroadmin, ammyy, hoptodesk, netsupport, simplehelp, remote utilities, getscreen, radmin, tacticalrmm]
+  chemin:
+    action: service_cree
+    fichier|contains: *outils
+  condition: nom or chemin
+level: medium
+falsepositives:
+  - Outil du prestataire, à sa toute première installation
+nexlog:
+  score: 50
+  tactique: acces
+  habitude: service
+  nouveau_seulement: true
+  facteurs: {hors_horaires: 12, serveur: 8}
+  regrouper: [machine, service]
+  silence: 24h
+  iso27001: ["8.16", "8.19", "8.20"]
+  fiche:
+    titre: "Un logiciel de prise en main à distance a été installé sur {machine}"
+    question: "Avez-vous installé « {service} » sur {machine}, avec votre prestataire habituel ?"
+    passe: "Le {date}, « {service} » a été installé sur {machine}[[ avec le compte « {compte} »]]. Ce logiciel permet à quelqu'un d'autre de voir l'écran et d'utiliser l'ordinateur à distance."
+    pourquoi: "Les prestataires s'en servent pour dépanner. Les escrocs aussi : ils se font passer pour un technicien, au téléphone, et le font installer."
+    gestes:
+      - "Demandez à la personne si quelqu'un l'a appelée, ou si un message lui a dit d'installer ce logiciel."
+      - "Si oui, débranchez {machine} du réseau, sans l'éteindre."
+      - "Si des codes ont été donnés, appelez votre banque."
+    expert: "Tout de suite si ce n'est ni vous ni votre prestataire."
+  technique:
+    resume: "Service d'un outil d'accès à distance absent des habitudes de l'entreprise (7045, 4697)."
+    verifications:
+      - "Chemin du service : {fichier}"
+      - "Identifiant ou relais configuré : est-ce bien le vôtre ? Pour ScreenConnect, il figure dans le nom du service."
+      - "Sessions entrantes dans les journaux du logiciel, puis programmes lancés juste après."

@@ -27,7 +27,7 @@ L'agent Go de Tancrède et l'agent Rust de Baptiste ne parlent pas le même prot
 
 La diapositive 9 du pitch annonce PostgreSQL. Le prototype utilise SQLite.
 
-**Proposition :** SQLite, et corriger la diapositive : « base intégrée (SQLite) » et « règles au format Sigma ». PostgreSQL redeviendrait utile pour une console qui suit des dizaines de clients.
+**Proposition :** SQLite, et corriger la diapositive : « base intégrée (SQLite) » et « règles au format Sigma ». Même la console du prestataire peut s'en passer : voir [pourquoi](../05-ameliorations/console-prestataire.md#pourquoi-ces-choix).
 
 ### D3 : que veut dire IERA ?
 
@@ -54,6 +54,18 @@ Le code est dans le dépôt d'essai de Baptiste. Les dépôts `Nexlog-server` et
 ### D7 : logo définitif et nom de la mascotte
 
 Le logo et le hibou du prototype ont été redessinés d'après nos images. Il faut choisir la version officielle, et valider ou non le nom « Nox ».
+
+### D8 : quel Gantt fait foi ?
+
+Deux Gantts existent en ligne. Le premier est celui de l'équipe. Le second reprend ses 39 tâches et en propose 23 de plus, dont les entretiens et les essais, avec un compte rendu de réunion guidé.
+
+**Proposition :** choisir à la réunion de rentrée, reporter l'avancement dans celui qu'on garde, et ne plus toucher à l'autre.
+
+### D9 : quelles améliorations retient-on ?
+
+Seize idées sont [classées et prêtes à être votées](../05-ameliorations/README.md).
+
+**Proposition :** cinq votes par personne avant le pitch. Trois votes sur une idée la font entrer dans le Gantt. La console du prestataire est la plus utile au projet, mais aussi la plus longue.
 
 ## Décisions prises
 

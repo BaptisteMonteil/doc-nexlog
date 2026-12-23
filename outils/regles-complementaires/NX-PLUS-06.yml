@@ -1,0 +1,47 @@
+title: Sauvegarde arrêtée à la main
+id: NX-PLUS-06
+status: experimental
+description: Une commande arrête ou désactive un programme de sauvegarde, comme avant un rançongiciel.
+author: Équipe Nexlog
+date: 2026-12-23
+tags: [attack.impact, attack.t1489]
+logsource: {product: nexlog}
+detection:
+  windows:
+    action: programme_lance
+    processus: [net.exe, net1.exe, sc.exe, cmd.exe, powershell.exe, pwsh.exe, wmic.exe]
+    commande|re: '(?i)(\s|"|;|&)(stop|stop-service|delete|config|set-service)\s.*(veeam|acronis|backup|sauvegarde|wbengine|cobian|nakivo|arcserve|altaro|urbackup|macrium|shadowprotect|\bvss\b)'
+  sans_effet:
+    # « sc config » ne compte que s'il désactive le service.
+    commande|re: '(?i)\s(config|set-service)\s'
+  desactive:
+    commande|re: '(?i)(start=\s*disabled|-startuptype\s+"?disabled)'
+  linux:
+    action: elevation_ok
+    commande|re: '(?i)systemctl\s+(--now\s+)?(stop|disable|mask)\s.*(veeam|acronis|backup|sauvegarde|urbackup|bacula|bareos|borg|restic|rsnapshot)'
+  condition: (windows and not sans_effet) or (windows and desactive) or linux
+level: high
+falsepositives:
+  - Mise à jour ou dépannage de la sauvegarde par le prestataire
+nexlog:
+  score: 63
+  facteurs: {hors_horaires: 14, admin_habituel: -26, mise_a_jour: -12, logiciel_installe: -12}
+  regrouper: [machine]
+  silence: 2h
+  iso27001: ["8.7", "8.13", "8.16"]
+  fiche:
+    titre: "La sauvegarde a été arrêtée sur {machine}"
+    question: "Votre prestataire a-t-il arrêté la sauvegarde de {machine} ?"
+    passe: "Le {date}, une commande a arrêté le programme de sauvegarde de {machine}[[, avec le compte « {compte} »]]."
+    pourquoi: "Avant de bloquer les fichiers d'une entreprise, les pirates arrêtent ses sauvegardes, pour qu'elle ne puisse pas s'en sortir seule."
+    gestes:
+      - "Demandez à votre prestataire s'il intervient sur les sauvegardes."
+      - "Sinon, débranchez vos disques de sauvegarde."
+      - "Vérifiez avec lui que la dernière sauvegarde est utilisable."
+    expert: "Immédiatement si votre prestataire n'y est pour rien."
+  technique:
+    resume: "Arrêt ou désactivation d'un service de sauvegarde en ligne de commande."
+    verifications:
+      - "Commande : {commande}"
+      - "Autres services arrêtés sur la même machine et sur les autres serveurs."
+      - "Copie hors ligne : la mettre à l'abri avant toute autre action."

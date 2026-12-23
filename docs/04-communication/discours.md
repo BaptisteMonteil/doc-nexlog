@@ -15,6 +15,12 @@ maj: 2026-12-23
 
 « 30 minutes » est un **objectif** tant que personne n'a chronométré une installation, et le mini-PC n'a pas encore été essayé. Le prestataire reçoit un dossier pour les alertes urgentes et celles que le gérant ne reconnaît pas, pas pour toutes.
 
+### Trois façons de rendre le pitch plus fort
+
+1. **Ouvrir sur un chiffre vérifié :** « L'an dernier, 39 % des petites et moyennes entreprises françaises ont connu un incident cyber. » Source : [baromètre France Num 2026](../01-besoin/cibles-et-marche.md#les-chiffres-du-besoin).
+2. **Montrer au lieu d'expliquer :** afficher l'[alerte technique et le message de Nexlog](../../assets/captures/deux-versions.png) côte à côte, et demander à la salle laquelle elle comprend.
+3. **Donner notre propre mesure :** le résultat du [test de lecture](../../outils/test-de-lecture/README.md), même petit, vaut mieux qu'un chiffre emprunté.
+
 ## Adapter au public
 
 | Public | Rendus | Comment présenter Nexlog |
@@ -35,7 +41,7 @@ maj: 2026-12-23
 Choix volontaire. En pleine attaque, un non-expert a besoin d'une consigne fiable. Nos fiches sont écrites d'avance et relues.
 
 **Pourquoi pas Wazuh ?**
-Wazuh est fait pour des analystes. Nexlog est fait pour qu'un prestataire local suive de petits clients, et que le gérant comprenne.
+Wazuh est fait pour des analystes. Nexlog est fait pour qu'un prestataire local suive de petits clients, et que le gérant comprenne. Il demande aussi une [machine bien plus modeste](../01-besoin/cibles-et-marche.md#qui-dautre-existe).
 
 **Le prestataire voit des données personnelles ?**
 Oui, il est sous-traitant au sens du RGPD. Il faut un contrat, et Nexlog ne lui envoie que le nécessaire.
@@ -47,7 +53,13 @@ Ils viennent d'une simulation écrite par la même personne que les règles. Ils
 Nexlog signale l'arrêt, mais ne voit plus la suite.
 
 **Un prestataire peut-il suivre tous ses clients sur un écran ?**
-Pas encore. Une entreprise par serveur aujourd'hui, la console multi-clients est la prochaine grande étape.
+Pas encore. Une entreprise par serveur aujourd'hui. Voici la [maquette](../05-ameliorations/console-prestataire.md) de la console qui les réunira : c'est la prochaine grande étape.
+
+**La loi NIS2 oblige-t-elle vos clients à s'équiper ?**
+Les plus petits, en général non. Elle vient d'être [votée en France](../01-besoin/reglementation.md#nis2-en-france--où-en-est-on-), et ses décrets sont attendus. En revanche, les grandes entreprises concernées vont demander des garanties à leurs fournisseurs.
+
+**Avez-vous utilisé une IA pour développer ?**
+Répondre simplement oui, et dire où : l'historique public du prototype le montre. Par exemple : « Oui, une IA nous a aidés à écrire une partie du code et des documents. Le produit, lui, n'en contient aucune. Nous avons relu, essayé et mesuré, et chacun de nous peut vous expliquer sa partie. » **La dernière phrase doit être vraie** : s'y préparer avec la [visite du code](../02-technique/visite-du-code.md). Vérifier aussi les règles de l'IUT sur l'usage de l'IA.
 
 ## À vérifier avant de publier
 

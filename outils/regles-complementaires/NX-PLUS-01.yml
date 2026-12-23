@@ -1,0 +1,44 @@
+# AVANT DE L'UTILISER : remplacez les deux noms ci-dessous par celui du compte leurre
+# créé chez ce client. Un nom différent par client, jamais publié : voir README.md.
+title: Compte leurre utilisé
+id: NX-PLUS-01
+status: experimental
+description: Quelqu'un essaie un compte qui ne sert à personne, créé exprès pour repérer un intrus.
+author: Équipe Nexlog
+date: 2026-12-23
+tags: [attack.lateral_movement, attack.t1078, attack.t1110.003]
+logsource: {product: nexlog}
+detection:
+  essai:
+    action: [connexion_ok, connexion_echec, elevation_ok, elevation_echec]
+    compte: exemple-leurre
+  changement:
+    action: [elevation_ok, mdp_reinitialise, groupe_ajout, compte_active]
+    cible: exemple-leurre
+  condition: essai or changement
+level: critical
+falsepositives:
+  - Test d'intrusion annoncé
+  - Prestataire qui prépare ou modifie le leurre lui-même
+nexlog:
+  score: 84
+  tactique: propagation
+  toujours: true
+  regrouper: [machine, ip]
+  silence: 1h
+  iso27001: ["5.16", "8.5", "8.16"]
+  fiche:
+    titre: "Quelqu'un a essayé le compte piège de {machine}"
+    passe: "Le {date}, quelqu'un s'est servi du compte piège sur {machine}[[ depuis {origine}]]. Ce compte n'appartient à personne : il a été créé pour repérer un intrus."
+    pourquoi: "Aucun collègue et aucun logiciel n'a de raison de l'utiliser. Celui qui l'essaie fouille probablement votre réseau."
+    gestes:
+      - "Débranchez du réseau l'appareil d'où vient l'essai[[ ({ip})]], sans l'éteindre."
+      - "Ne supprimez pas ce compte : il renseigne votre prestataire."
+      - "Attendez l'appel de votre prestataire : il est prévenu."
+    expert: "Immédiatement, sauf si votre prestataire fait un essai prévu."
+  technique:
+    resume: "Compte leurre sollicité (honeytoken). Sans usage légitime, chaque événement est un vrai signal."
+    verifications:
+      - "Autres comptes essayés depuis la même adresse dans les 24 heures."
+      - "Comment ce nom a-t-il été trouvé : annuaire, fichier, coffre de mots de passe ?"
+      - "Si la connexion a réussi : désactiver le compte, puis chercher où son mot de passe a été lu."
