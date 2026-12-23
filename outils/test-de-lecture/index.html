@@ -202,11 +202,12 @@ function accueil() {
     <p class="intro">Imaginez : vous dirigez une petite menuiserie. Votre informatique est surveillée et vous recevez cinq messages. Pour chacun, dites ce que vous en comprenez.</p>
     <p class="intro"><strong>C'est le message qu'on teste, pas vous.</strong> Si vous ne comprenez pas, c'est une réponse utile.</p>
     <form id="depart"><fieldset class="question"><legend>Travaillez-vous dans l'informatique, ou l'étudiez-vous ?</legend><div class="choix deux">${radio('info', 0, 'Non')}${radio('info', 1, 'Oui')}</div></fieldset>
-    <div class="suite"><button class="bouton vif">Commencer</button></div></form>
+    <div class="suite"><button type="button" class="bouton vif" id="aller">Commencer</button></div></form>
     <p class="discret note">Anonyme : ni nom ni adresse, et rien n'est envoyé. À la fin, vous recevez un code à transmettre. Projet étudiant de BUT Réseaux et Télécommunications.</p>
     <p class="discret note"><a href="#resultats">Équipe Nexlog : dépouiller les codes reçus</a></p>`);
-  $('#depart').addEventListener('submit', (e) => {
-    e.preventDefault(); const r = new FormData(e.target).get('info');
+  // Un clic plutôt qu'un envoi de formulaire : certains aperçus bloquent les formulaires.
+  $('#aller').addEventListener('click', () => {
+    const r = new FormData($('#depart')).get('info');
     if (r === null) return $('#depart fieldset').classList.add('manque');
     const voulue = (/[?&#]serie=([ab])/i.exec(location.href) || [])[1];
     serie = voulue ? voulue.toUpperCase() : Math.random() < .5 ? 'A' : 'B'; info = r; reponses = []; situation(0);
@@ -229,11 +230,11 @@ function situation(i) {
     <fieldset class="question"><legend>Pour vous, c'est…</legend><div class="choix trois">${GRAVITES.map((g, k) => radio('gravite', k, g)).join('')}</div></fieldset>
     <fieldset class="question"><legend>Que faites-vous en premier ?</legend><div class="choix">${[...s.choix, NE_SAIT_PAS].map((g, k) => radio('geste', k, g)).join('')}</div></fieldset>
     <fieldset class="question"><legend>J'ai compris ce qui s'est passé</legend><div class="choix echelle">${[1, 2, 3, 4, 5].map((n) => radio('compris', n, n)).join('')}</div><p class="bornes discret"><span>Pas du tout</span><span>Tout à fait</span></p></fieldset>
-    <div class="suite"><button class="bouton vif">${i < 4 ? 'Message suivant' : 'Terminer'}</button></div></form>`);
+    <div class="suite"><button type="button" class="bouton vif" id="suivant">${i < 4 ? 'Message suivant' : 'Terminer'}</button></div></form>`);
   debut = performance.now();
-  $('#reponse').addEventListener('submit', (e) => {
-    e.preventDefault(); const d = new FormData(e.target); let premier;
-    for (const f of e.target.querySelectorAll('fieldset')) { const vide = d.get(f.querySelector('input').name) === null; f.classList.toggle('manque', vide); if (vide && !premier) premier = f; }
+  $('#suivant').addEventListener('click', () => {
+    const d = new FormData($('#reponse')); let premier;
+    for (const f of $('#reponse').querySelectorAll('fieldset')) { const vide = d.get(f.querySelector('input').name) === null; f.classList.toggle('manque', vide); if (vide && !premier) premier = f; }
     if (premier) { premier.querySelector('input').focus(); return; }
     reponses.push({ gravite: +d.get('gravite'), geste: +d.get('geste'), compris: +d.get('compris'), secondes: (performance.now() - debut) / 1000 });
     i < 4 ? situation(i + 1) : fin();
