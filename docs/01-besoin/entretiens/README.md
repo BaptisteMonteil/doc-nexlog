@@ -32,7 +32,7 @@ Deux ou trois conversations de vingt minutes avec des prestataires informatiques
 |---|---|
 | 2 min | Se présenter. Demander l'accord pour prendre des notes |
 | 13 min | Écouter. Les questions sont dans [Cibles et marché](../cibles-et-marche.md#ce-quil-faut-demander-en-entretien) |
-| 4 min | Montrer **une seule chose** : l'[image des deux versions](../../../assets/captures/deux-versions.png) ou la [maquette de la console](../../05-ameliorations/console-prestataire.md) |
+| 4 min | Montrer **une seule chose** : l'[image des deux versions](../../../assets/captures/deux-versions.png) |
 | 1 min | Demander : « Qui d'autre devrions-nous appeler ? » |
 
 **Faire raconter plutôt que faire approuver.** « Racontez-moi la dernière alerte que vous avez reçue » apprend quelque chose. « Est-ce que notre idée vous plaît ? » n'apprend rien : on nous répondra oui par politesse.

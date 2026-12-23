@@ -27,7 +27,7 @@ L'agent Go de Tancrède et l'agent Rust de Baptiste ne parlent pas le même prot
 
 La diapositive 9 du pitch annonce PostgreSQL. Le prototype utilise SQLite.
 
-**Proposition :** SQLite, et corriger la diapositive : « base intégrée (SQLite) » et « règles au format Sigma ». Même la console du prestataire peut s'en passer : voir [pourquoi](../05-ameliorations/console-prestataire.md#pourquoi-ces-choix).
+**Proposition :** SQLite, et corriger la diapositive : « base intégrée (SQLite) » et « règles au format Sigma ». PostgreSQL n'apporterait rien ici : un seul programme écrit, sur une seule machine.
 
 ### D3 : que veut dire IERA ?
 
@@ -63,9 +63,9 @@ Deux Gantts existent en ligne. Le premier est celui de l'équipe. Le second repr
 
 ### D9 : quelles améliorations retient-on ?
 
-Seize idées sont [classées et prêtes à être votées](../05-ameliorations/README.md).
+Quatorze idées sont [classées et prêtes à être votées](../05-ameliorations/README.md).
 
-**Proposition :** cinq votes par personne avant le pitch. Trois votes sur une idée la font entrer dans le Gantt. La console du prestataire est la plus utile au projet, mais aussi la plus longue.
+**Proposition :** cinq votes par personne avant le pitch. Trois votes sur une idée la font entrer dans le Gantt.
 
 ## Décisions prises
 
@@ -77,6 +77,7 @@ Seize idées sont [classées et prêtes à être votées](../05-ameliorations/RE
 | 09/12/2026 | **Escalade à deux niveaux**, décidée par Nexlog | Le gérant ne peut pas juger la gravité |
 | 09/12/2026 | NIS2 et ISO 27001 sont des **arguments d'appui** | Nexlog ne rend pas conforme |
 | 16/12/2026 | Identité visuelle autour d'un **hibou** (charte v2.0) | Il veille la nuit et voit dans le noir |
+| 23/12/2026 | **Pas de console du prestataire** réunissant plusieurs clients | Elle ferait sortir des données de l'entreprise |
 
 Ces lignes ont été reconstituées à partir de nos échanges et du document de cadrage. Si l'une d'elles n'a jamais été validée par les quatre, la remonter dans « À trancher ».
 

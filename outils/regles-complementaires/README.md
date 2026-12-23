@@ -75,7 +75,7 @@ Même limite que pour le prototype : les règles, l'activité et les attaques si
 
 ## Ce qu'elles ne voient pas
 
-- **Un AnyDesk portable**, lancé sans être installé : l'agent 0.2.0 ne transmet que le lancement d'une liste fixe de programmes. Il faut l'allonger ([amélioration n° 12](../../docs/05-ameliorations/README.md)).
+- **Un AnyDesk portable**, lancé sans être installé : l'agent 0.2.0 ne transmet que le lancement d'une liste fixe de programmes. Il faut l'allonger ([amélioration n° 10](../../docs/05-ameliorations/README.md)).
 - **Un arrêt de sauvegarde fait à la souris**, dans la fenêtre des services : il ne passe pas par une commande.
 - **Le compte piège sur une machine sans agent**, sauf s'il s'agit d'un compte du domaine et que le contrôleur est surveillé.
 - **Une commande sous Windows si l'audit a été coupé** : les règles 3 à 6 lisent les commandes lancées, que l'installation de l'agent fait noter à Windows. La règle 2 lit un journal actif par défaut.

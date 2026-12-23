@@ -24,7 +24,7 @@ Des premières versions à relire et à corriger, pas des rendus terminés. Les 
 
 | Jalon | Déjà prêt | Ce qui manque surtout |
 |---|---|---|
-| J2 | [Discours](../04-communication/discours.md), [maquette de la console](../05-ameliorations/console-prestataire.md), [test de lecture](../../outils/test-de-lecture/README.md) | Décisions D1, D2 et D4, un chiffre à nous, une répétition chronométrée |
+| J2 | [Discours](../04-communication/discours.md), [image des deux versions](../../assets/captures/deux-versions.png), [test de lecture](../../outils/test-de-lecture/README.md) | Décisions D1, D2 et D4, un chiffre à nous, une répétition chronométrée |
 | J3 | Affiche en deux versions, bannière et message LinkedIn | Choix du logo (D7), QR code à essayer sur papier. Il peut mener au [diagnostic](../../outils/diagnostic/index.html) |
 | J4 | Brouillon du résumé technique, [visite du code](../02-technique/visite-du-code.md) | Avancement réel jusqu'en mars |
 | J5 | Brouillon de l'évaluation, [risques du projet](risques.md) | Comptes rendus de réunion, bilan de chacun |

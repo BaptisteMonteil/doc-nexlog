@@ -37,7 +37,6 @@ Les priorités viennent du document d'équipe du 15 décembre. La dernière colo
 | Interface | Liste, détail et suivi des alertes | POC | ✅ |
 | Interface | Tableau de bord | Souhaitable | ✅ |
 | Interface | Rapport mensuel d'une page | Évolution | ✅ |
-| Interface | Console du prestataire, plusieurs clients | Souhaitable | 🟡 [Maquette et découpage](../05-ameliorations/console-prestataire.md) prêts, rien de codé |
 | Sécurité | Connexion et rôles | POC | ✅ Administrateur, prestataire, lecteur |
 | Sécurité | Double authentification | Souhaitable | ✅ |
 | Sécurité | Durée de conservation réglable, purge | Souhaitable | ✅ 30 jours en base, 180 jours en archives |
@@ -47,7 +46,7 @@ Les priorités viennent du document d'équipe du 15 décembre. La dernière colo
 | Démo | Attaques rejouables | POC | ✅ 13 attaques |
 | Démo | Mesures sur le matériel cible | POC | ❌ Faites sur machine virtuelle, pas sur mini-PC |
 
-La console du prestataire et le domaine « Conformité » ne figurent pas dans le document du 15 décembre. Ils viennent du cadrage du 9 décembre.
+Le domaine « Conformité » ne figure pas dans le document du 15 décembre. Il vient du cadrage du 9 décembre.
 
 ## Ce que Nexlog ne fait pas
 
@@ -55,6 +54,7 @@ La console du prestataire et le domaine « Conformité » ne figurent pas dans l
 |---|---|
 | Bloquer une attaque | C'est le rôle d'un EDR. Une action automatique peut casser une machine saine. |
 | Remplacer un antivirus | Nexlog lit les journaux, pas les fichiers ni la mémoire. |
+| Réunir plusieurs clients sur une console de prestataire | Les données d'une entreprise ne doivent pas en sortir ([décision du 23 décembre](../03-organisation/decisions.md#décisions-prises)). |
 | Fournir des analystes 24 h/24 | C'est le prestataire local qui traite les alertes. |
 | Rendre conforme au RGPD, à NIS2 ou à ISO 27001 | Nexlog aide à détecter, dater et documenter. Le reste dépend de l'entreprise. |
 | Rédiger les alertes avec une IA | Les textes sont écrits d'avance et relus. La même alerte donne toujours le même texte. |

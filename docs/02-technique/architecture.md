@@ -64,7 +64,7 @@ Source pour l'agent Go : [compte rendu de test du 15 décembre](https://github.c
 
 ## Limites connues
 
-- Une seule entreprise par serveur : la console multi-clients reste à faire.
+- Une seule entreprise par serveur. C'est [voulu](../03-organisation/decisions.md#décisions-prises) : les données d'un client restent chez lui.
 - E-mails seulement, ni SMS ni appel. Un e-mail peut arriver trop tard, ou ne pas partir si l'attaque touche la messagerie.
 - Aucun agent pour les pare-feu, les bornes Wi-Fi ou les NAS.
 - Un pirate administrateur peut arrêter l'agent. Nexlog signale l'arrêt, mais ne voit plus la suite.

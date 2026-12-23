@@ -53,7 +53,7 @@ Ils viennent d'une simulation écrite par la même personne que les règles. Ils
 Nexlog signale l'arrêt, mais ne voit plus la suite.
 
 **Un prestataire peut-il suivre tous ses clients sur un écran ?**
-Pas encore. Une entreprise par serveur aujourd'hui. Voici la [maquette](../05-ameliorations/console-prestataire.md) de la console qui les réunira : c'est la prochaine grande étape.
+Non, et c'est voulu : réunir les clients au même endroit ferait sortir leurs données de l'entreprise. Chaque client garde son Nexlog chez lui. Quand l'un d'eux a besoin de lui, le prestataire reçoit un e-mail, puis ouvre le Nexlog de ce client.
 
 **La loi NIS2 oblige-t-elle vos clients à s'équiper ?**
 Les plus petits, en général non. Elle vient d'être [votée en France](../01-besoin/reglementation.md#nis2-en-france--où-en-est-on-), et ses décrets sont attendus. En revanche, les grandes entreprises concernées vont demander des garanties à leurs fournisseurs.

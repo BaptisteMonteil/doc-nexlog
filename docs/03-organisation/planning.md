@@ -74,6 +74,6 @@ Copie du Gantt partagé en ligne au 23 décembre 2026. **Il reste la référence
 ## Corrections proposées
 
 - **P2-17** mentionne encore une « option Ollama », alors que l'IA est abandonnée depuis le 9 décembre.
-- **Tâches absentes du Gantt :** [entretiens](../01-besoin/entretiens/README.md) avec des prestataires, [test de lecture](../../outils/test-de-lecture/README.md), [console](../05-ameliorations/console-prestataire.md) multi-clients, essai sur Windows 10 et 11.
+- **Tâches absentes du Gantt :** [entretiens](../01-besoin/entretiens/README.md) avec des prestataires, [test de lecture](../../outils/test-de-lecture/README.md), essai sur Windows 10 et 11.
 - **Marge :** ne plus ajouter de fonction après le 30 avril, et garder les deux dernières semaines pour les répétitions.
 - **Temps gagné :** le prototype couvre des tâches prévues jusqu'en avril. Ce temps peut aller aux essais réels, aux entretiens et à la relecture du code par toute l'équipe. Chacun doit pouvoir l'expliquer au J9 : voir la [visite du code](../02-technique/visite-du-code.md).

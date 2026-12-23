@@ -54,7 +54,7 @@ Deux pièges devant un jury informé :
 |---|---|---|
 | Nexlog Essentiel | TPE, par son prestataire | Quelques euros par poste et par mois |
 | Nexlog PME | PME avec informaticien | Abonnement mensuel et boîtier |
-| Nexlog Partenaire | Prestataire | Licence au volume, tarif dégressif, console multi-clients |
+| Nexlog Partenaire | Prestataire | Licence au volume, tarif dégressif |
 
 ## Ce qu'il faut demander en entretien
 

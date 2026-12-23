@@ -20,7 +20,7 @@ Projet tutoré de BUT3 Réseaux et Télécommunications, parcours Cybersécurit�
 | Agent | Deux versions incompatibles : Go (0.1) et Rust (0.2). [À trancher](docs/03-organisation/decisions.md#d1--quel-agent-garder-) |
 | Affiche (J3), résumé technique (J4), évaluation (J5) | [Premières versions](docs/03-organisation/jalons.md#ce-qui-est-déjà-préparé) à relire |
 | Entretiens avec des prestataires et des PME | Aucun compte rendu à ce jour. [Guide prêt](docs/01-besoin/entretiens/README.md) |
-| Améliorations | [Seize idées à voter](docs/05-ameliorations/README.md), [cinq outils prêts](outils/README.md) |
+| Améliorations | [Quatorze idées à voter](docs/05-ameliorations/README.md), [quatre outils prêts](outils/README.md) |
 
 **À faire en premier :** lire les [décisions à prendre](docs/03-organisation/decisions.md#à-trancher-en-équipe), dont trois changent le contenu du pitch. Puis faire passer le [test de lecture](outils/test-de-lecture/README.md) à deux ou trois proches chacun pendant les vacances.
 
@@ -48,7 +48,7 @@ Projet tutoré de BUT3 Réseaux et Télécommunications, parcours Cybersécurit�
 | Logo, couleurs, polices | [Charte graphique](docs/04-communication/charte-graphique.md) |
 | Quoi dire au jury, aux prestataires, aux PME | [Discours](docs/04-communication/discours.md) |
 | Les idées pour aller plus loin, et y voter | [Améliorations](docs/05-ameliorations/README.md) |
-| Test, diagnostic, fiche, maquette, règles | [Outils](outils/README.md) |
+| Test, diagnostic, fiche, règles | [Outils](outils/README.md) |
 
 ## Les autres dépôts
 
