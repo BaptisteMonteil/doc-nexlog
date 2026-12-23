@@ -57,7 +57,7 @@ Le logo et le hibou du prototype ont été redessinés d'après nos images. Il f
 
 ### D8 : quel Gantt fait foi ?
 
-Deux Gantts existent en ligne. Le premier est celui de l'équipe. Le second reprend ses 39 tâches et en propose 23 de plus, dont les entretiens et les essais, avec un compte rendu de réunion guidé.
+Deux Gantts existent en ligne. Le premier est celui de l'équipe. Le second reprend ses 39 tâches et en propose 22 de plus, dont les entretiens et les essais, avec un compte rendu de réunion guidé.
 
 **Proposition :** choisir à la réunion de rentrée, reporter l'avancement dans celui qu'on garde, et ne plus toucher à l'autre.
 
