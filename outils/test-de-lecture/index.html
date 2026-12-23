@@ -295,6 +295,12 @@ function resultats() {
 }
 const aiguiller = () => location.hash === '#resultats' ? resultats() : accueil();
 addEventListener('hashchange', aiguiller); aiguiller();
+// Dans un aperçu intégré, un lien « # » peut quitter la page : on change d'écran nous-mêmes.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  e.preventDefault(); try { history.replaceState(null, '', a.getAttribute('href') === '#' ? '#test' : a.getAttribute('href')); } catch { /* aperçu sans adresse */ }
+  a.getAttribute('href') === '#resultats' ? resultats() : accueil();
+});
 </script>
 </body>
 </html>

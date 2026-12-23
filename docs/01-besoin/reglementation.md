@@ -29,7 +29,7 @@ Ces délais sont résumés pour les clients dans la [fiche réflexe](../../outil
 
 ## NIS2 en France : où en est-on ?
 
-La loi « Résilience », qui transpose NIS2, a été [votée définitivement le 15 décembre 2026](https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite). Au 23 décembre, sa promulgation et ses décrets d'application sont encore attendus.
+La loi « Résilience », qui transpose NIS2, a été [votée définitivement le 15 décembre 2026](https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite). Elle vise près de 15 000 organisations, contre 500 auparavant. Au 23 décembre, sa promulgation et ses décrets d'application sont encore attendus.
 
 - **À dire au pitch :** « La loi vient d'être votée. Nos clients les plus petits n'y sont en général pas soumis, mais leurs donneurs d'ordre vont leur demander des preuves. »
 - **À ne pas dire :** « NIS2 oblige les TPE à s'équiper. »
