@@ -27,12 +27,14 @@ Source et méthode : [TESTS.md](https://github.com/BaptisteMonteil/test-serveur-
 - **Prototype Rust :** Debian 12, Debian 13, Ubuntu 24.04 et Windows Server 2025. GitHub rejoue ces essais à chaque modification.
 - **Agent Go 0.1 (15 décembre) :** démarrage, lecture de journald et connexion chiffrée validés sur Debian 13. Il reste à confirmer sur la VM la reprise après coupure et la réception côté serveur.
 
+- **Compte piège (23 décembre) :** sur Ubuntu 24.04, avec le vrai serveur, le vrai agent et un vrai service SSH. Une seule tentative de connexion, et les deux e-mails partent environ deux secondes plus tard. Détails et essais des [règles complémentaires](../../outils/regles-complementaires/README.md#ce-que-donnent-les-essais).
+
 ## Ce qui reste à prouver
 
 | Preuve | Pour quel rendu | Responsable |
 |---|---|---|
 | Temps d'installation chronométré (objectif : moins de 30 minutes) | J2, J8 | À attribuer |
-| Test de lecture : 5 alertes lues par des non-techniciens | J2, J7 | À attribuer |
+| Test de lecture : 5 alertes lues par des non-techniciens. [Outil prêt](../../outils/test-de-lecture/README.md) | J2, J7 | À attribuer |
 | Agent sur Windows 10 et 11 | J4, J9 | À attribuer |
 | E-mails avec une vraie messagerie | J9 | À attribuer |
 | Contrôleur de domaine Windows | J9 | À attribuer |

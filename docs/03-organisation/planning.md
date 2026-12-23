@@ -6,7 +6,9 @@ maj: 2026-12-23
 
 # Planning
 
-Copie du Gantt en ligne au 23 décembre 2026. **Le Gantt en ligne reste la référence** pour l'avancement ; le lien circule dans la discussion de l'équipe.
+Copie du Gantt partagé en ligne au 23 décembre 2026. **Il reste la référence** pour l'avancement ; le lien circule dans la discussion de l'équipe.
+
+> **Il existe maintenant deux Gantts en ligne**, et ce qu'on change dans l'un n'apparaît pas dans l'autre. Lequel garder : [décision D8](decisions.md#d8--quel-gantt-fait-foi-).
 
 > **Le Gantt est en retard sur la réalité.** Plusieurs tâches y sont à 0 % alors que le prototype les couvre déjà, au moins en partie : elles sont marquées 🔧. À mettre à jour en réunion, une fois les [décisions](decisions.md) prises.
 
@@ -72,6 +74,6 @@ Copie du Gantt en ligne au 23 décembre 2026. **Le Gantt en ligne reste la réf�
 ## Corrections proposées
 
 - **P2-17** mentionne encore une « option Ollama », alors que l'IA est abandonnée depuis le 9 décembre.
-- **Tâches absentes du Gantt :** entretiens avec des prestataires, test de lecture par des non-techniciens, maquette de la console multi-clients, essai sur Windows 10 et 11.
+- **Tâches absentes du Gantt :** [entretiens](../01-besoin/entretiens/README.md) avec des prestataires, [test de lecture](../../outils/test-de-lecture/README.md), [console](../05-ameliorations/console-prestataire.md) multi-clients, essai sur Windows 10 et 11.
 - **Marge :** ne plus ajouter de fonction après le 30 avril, et garder les deux dernières semaines pour les répétitions.
-- **Temps gagné :** le prototype couvre des tâches prévues jusqu'en avril. Ce temps peut aller aux essais réels, aux entretiens et à la relecture du code par toute l'équipe. Chacun doit pouvoir l'expliquer au J9.
+- **Temps gagné :** le prototype couvre des tâches prévues jusqu'en avril. Ce temps peut aller aux essais réels, aux entretiens et à la relecture du code par toute l'équipe. Chacun doit pouvoir l'expliquer au J9 : voir la [visite du code](../02-technique/visite-du-code.md).

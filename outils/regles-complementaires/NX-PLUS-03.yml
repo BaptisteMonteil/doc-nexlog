@@ -1,0 +1,42 @@
+title: Bureau à distance ouvert
+id: NX-PLUS-03
+status: experimental
+description: Une commande autorise le bureau à distance de Windows ou l'ouvre dans le pare-feu.
+author: Équipe Nexlog
+date: 2026-12-23
+tags: [attack.lateral_movement, attack.t1021.001, attack.t1112]
+logsource: {product: nexlog}
+detection:
+  source:
+    action: [programme_lance, script_suspect]
+  registre:
+    commande|re: '(?i)fdenytsconnections.*(/d\s+"?(0x)?0+"?(\s|$)|-value\s+"?0)'
+  parefeu:
+    commande|re: '(?i)(netsh.*(remote desktop|bureau . distance|3389).*(enable=yes|action=allow)|enable-netfirewallrule.*(remote ?desktop|bureau . distance))'
+  wmi:
+    commande|contains: 'setallowtsconnections 1'
+  condition: source and (registre or parefeu or wmi)
+level: medium
+falsepositives:
+  - Prestataire qui prépare une machine
+nexlog:
+  score: 52
+  facteurs: {hors_horaires: 14, admin_habituel: -14}
+  regrouper: [machine]
+  silence: 12h
+  iso27001: ["8.9", "8.16", "8.20"]
+  fiche:
+    titre: "Le bureau à distance a été ouvert sur {machine}"
+    question: "Votre prestataire vient-il d'autoriser le bureau à distance sur {machine} ?"
+    passe: "Le {date}, une commande a autorisé les connexions à distance sur {machine}[[, avec le compte « {compte} »]]."
+    pourquoi: "C'est pratique pour dépanner. C'est aussi une porte que les pirates ouvrent pour revenir plus tard."
+    gestes:
+      - "Demandez à votre prestataire s'il a fait ce réglage."
+      - "Sinon, coupez-le : Paramètres, Système, Bureau à distance."
+    expert: "Aujourd'hui si personne n'a fait ce réglage."
+  technique:
+    resume: "Activation de RDP en ligne de commande (registre, pare-feu ou WMI)."
+    verifications:
+      - "Commande : {commande}"
+      - "Port 3389 joignable depuis Internet ?"
+      - "Connexions de type 10 dans les heures qui suivent."

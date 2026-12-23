@@ -1,0 +1,37 @@
+title: Passage caché dans le réseau
+id: NX-PLUS-04
+status: experimental
+description: Windows est réglé pour relayer des connexions vers un autre ordinateur (netsh portproxy).
+author: Équipe Nexlog
+date: 2026-12-23
+tags: [attack.defense_evasion, attack.t1090.001]
+logsource: {product: nexlog}
+detection:
+  relais:
+    action: programme_lance
+    commande|re: '(?i)netsh(\.exe)?"?\s+(interface|int)\s+portproxy\s+(add|set)\s'
+  condition: relais
+level: high
+falsepositives:
+  - Redirection posée par le prestataire pour un vieux logiciel
+nexlog:
+  score: 64
+  facteurs: {hors_horaires: 12, admin_habituel: -10}
+  regrouper: [machine]
+  silence: 6h
+  iso27001: ["8.16", "8.20", "8.22"]
+  fiche:
+    titre: "Un passage caché a été créé sur {machine}"
+    question: "Votre prestataire a-t-il posé une redirection réseau sur {machine} ?"
+    passe: "Le {date}, une commande a réglé {machine} pour transmettre des connexions vers un autre ordinateur[[, avec le compte « {compte} »]]."
+    pourquoi: "Un pirate s'en sert pour atteindre, à travers cette machine, des ordinateurs qu'il ne voit pas depuis Internet."
+    gestes:
+      - "Demandez à votre prestataire s'il a fait ce réglage."
+      - "Sinon, débranchez {machine} du réseau, sans l'éteindre."
+    expert: "Immédiatement si votre prestataire n'y est pour rien."
+  technique:
+    resume: "Relais TCP posé avec netsh interface portproxy."
+    verifications:
+      - "Commande : {commande}"
+      - "Redirections en place : netsh interface portproxy show all"
+      - "Machine visée par la redirection : la traiter comme exposée."

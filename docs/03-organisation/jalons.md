@@ -18,6 +18,18 @@ maj: 2026-12-23
 | J8 | Présentation « investisseurs » et vidéo | 16 juin 2027 | R6.02 |
 | J9 | Démonstration technique du POC | 16 juin 2027 | R6.cyber.04, SAÉ6.cyber.01 |
 
+## Ce qui est déjà préparé
+
+Des premières versions à relire et à corriger, pas des rendus terminés. Les liens circulent dans la discussion de l'équipe.
+
+| Jalon | Déjà prêt | Ce qui manque surtout |
+|---|---|---|
+| J2 | [Discours](../04-communication/discours.md), [maquette de la console](../05-ameliorations/console-prestataire.md), [test de lecture](../../outils/test-de-lecture/README.md) | Décisions D1, D2 et D4, un chiffre à nous, une répétition chronométrée |
+| J3 | Affiche en deux versions, bannière et message LinkedIn | Choix du logo (D7), QR code à essayer sur papier. Il peut mener au [diagnostic](../../outils/diagnostic/index.html) |
+| J4 | Brouillon du résumé technique, [visite du code](../02-technique/visite-du-code.md) | Avancement réel jusqu'en mars |
+| J5 | Brouillon de l'évaluation, [risques du projet](risques.md) | Comptes rendus de réunion, bilan de chacun |
+| J8 | Une première vidéo de démonstration, [fiche réflexe](../../outils/fiche-reflexe/fiche-reflexe.pdf) | Rôles des quatre, partie financière |
+
 ## À faire confirmer par l'enseignant référent
 
 Le document de cadrage se contredit sur trois points :
